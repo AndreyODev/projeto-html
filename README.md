@@ -1,6 +1,6 @@
 # Projeto HTML
 
-Site institucional estático de três páginas de uma universidade fictícia ("Unes"), feito apenas com HTML como exercício de estrutura de páginas, listas, links e formulário.
+Site institucional estático de três páginas de uma universidade chamada "Unes" no site, feito apenas com HTML como exercício de estrutura de páginas, listas, links e formulário.
 
 ## Páginas
 
